@@ -1,0 +1,7 @@
+{
+  "name": "HealthClaim AI - Adjudication MVP",
+  "description": "Autonomous Insurance Adjudication Agent. Upload a bill and policy, get a Pay/Deny decision in seconds using Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
